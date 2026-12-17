@@ -9,7 +9,7 @@ const frame=document.getElementById("tutorialFrame");
 
 abrir.onclick=function(){
 
-    frame.src="sent3.html";
+    frame.src="sent2.html";
 
     fondo.style.display="block";
 
